@@ -20,7 +20,7 @@
     "noImplicitThis": false,
     "noImplicitReturns": false,
     "noImplicitOverride": false,
-    "types": ["chrome", "jest"]
+    "types": ["chrome", "jest", "vite/client"]
   },
   "include": [
     "src",
