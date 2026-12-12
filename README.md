@@ -13,7 +13,7 @@ A Chrome browser extension for scanning and highlighting elements by custom attr
 
 ### 1. Install Dependencies
 
-Make sure you have Node.js (v18+) and pnpm installed.
+Make sure you have Node.js (v22.13+) and pnpm (v11.21+) installed.
 
 ```bash
 pnpm install
